@@ -1,1 +1,1 @@
-Laravel 5.4 with login and activation e-mail mandatory activation. Requirement : php 5.6.x or 7.x and MySQL and Composer Configuration run php command from console  php artisan migrate and edit configuration file .env in root directory
+Laravel 5.4 with login and user activation e-mail. Requirement : php 5.6.x or 7.x and MySQL and Composer Configuration run php command from console  php artisan migrate and edit configuration file .env in root directory
